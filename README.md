@@ -79,3 +79,4 @@ Currently h2png will take .h,v files formatted like the provided example (`examp
 ## Plans
 * Retrieve textures alongside sou,v files and then apply said textures correctly to the generated models. (To be incorporated in texture2mtl; UVs are already exported)
 * Add the ability to read .c,v files which would be used in conjunction with multiple sou,v and .h,v files to completely build and texture a model in correct orientation.
+* Add .nin conversion.
